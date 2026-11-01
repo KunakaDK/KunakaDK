@@ -42,33 +42,6 @@ I enjoy solving complex problems at the intersection of **electronics, networkin
 - Networking & System Administration  
 - AI & Data Engineering  
 
----
-
-## 📌 Featured Projects
-
-### 💬 Multi-Client Chat Application (Java)
-> Real-time client/server chat system with Swing UI and multi-user support.
-
-### 🚗 Intelligent Parking System (VHDL + FPGA)
-> Digital system for vehicle tracking, access control, and dynamic display management.
-
-### ⚡ Smart Energy Monitoring System (IoT)
-> ESP32 + MQTT + SQLite + Streamlit dashboard for energy & environment monitoring.
-
-### ☀️ AI-Powered Solar Tracking System
-> Embedded + cloud + ML solution that optimizes solar panel orientation using real-time data.
-
----
-
-## 🏆 Highlights
-
-- 🥇 Academic excellence recognition  
-- 🌍 Selected participant in advanced AI & Big Data training program  
-- 🗣️ Public speaking & leadership experience  
-- 🌱 Contributor to sustainability & tech-for-good initiatives  
-
----
-
 ## 🤝 Let’s Collaborate
 
 I'm open to:
