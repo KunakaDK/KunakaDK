@@ -1,40 +1,26 @@
-# 👋 Hi, I'm Daniel
+# Hi, I'm Daniel
 
-🚀 Engineering student specializing in **Cybersecurity & Embedded Systems**  
-🧠 Passionate about **AI, IoT, and Big Data**  
-⚙️ I build secure systems where **software meets hardware**
+Engineering student specializing in **Cybersecurity & Embedded Systems**  
+Passionate about **AI, IoT, and Big Data**  
+I build secure systems where **software meets hardware**
 
 ---
 
-## 🧩 About Me
+## About Me
 
 I’m a highly analytical engineering student focused on designing:
 
-- 🔐 Secure digital infrastructures  
-- 🤖 Intelligent embedded systems  
-- 🌐 IoT solutions with real-time data processing  
-- ☁️ Cloud & edge-integrated architectures  
-- 🧠 AI-powered optimization systems  
+- Secure digital infrastructures  
+- Intelligent embedded systems  
+- IoT solutions with real-time data processing  
+- Cloud & edge-integrated architectures  
+- AI-powered optimization systems  
 
 I enjoy solving complex problems at the intersection of **electronics, networking, and software security**.
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💻 Programming
-`C` `C++` `Python` `Java` `VHDL` `Verilog` `Assembly` `MATLAB` `Bash`
-
-### 🌐 Software & Frameworks
-`Django` `React` `Git` `Linux` `MySQL` `Oracle` `TensorFlow` `PyTorch`
-
-### 🔌 Embedded & Hardware
-`ESP32` `STM32` `AVR` `ARM` `FPGA` `Raspberry Pi`
-
-### 📡 Protocols
-`UART` `SPI` `I²C` `TCP/IP` `MQTT` `Ethernet`
-
-### 🧠 Concepts
+### Concepts
 - Embedded System Architecture & Security  
 - Cryptography & Ethical Hacking  
 - IoT & Cloud Computing  
@@ -42,7 +28,7 @@ I enjoy solving complex problems at the intersection of **electronics, networkin
 - Networking & System Administration  
 - AI & Data Engineering  
 
-## 🤝 Let’s Collaborate
+## Let’s Collaborate
 
 I'm open to:
 
