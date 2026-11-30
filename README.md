@@ -1,44 +1,27 @@
-# Hi, I'm Daniel
+# Daniel Kunaka
 
-Engineering student specializing in **Cybersecurity & Embedded Systems**  
-Passionate about **AI, IoT, and Big Data**  
-I build secure systems where **software meets hardware**
+Final-year engineering student in **Cybersecurity and Embedded Systems** at ENSA Tétouan, Morocco (ranked 1st of 44, 2025/26).
 
----
+I work on **dependable, efficient and secure AI for IoT and cyber-physical systems**: anomaly and intrusion detection that runs within the memory, latency and energy limits of edge hardware, with results that can be tested and audited. A second strand of my work applies the same signal-processing and decoding methods to neural data (TReND-CaMinA fellow, 2026).
 
-## About Me
+## Selected projects
 
-I’m a highly analytical engineering student focused on designing:
+| Project | What it shows |
+|---|---|
+| [Edge-AI Sentinel](https://github.com/KunakaDK/Edge-AI-Sentinel-1.0) | ESP32 telemetry → Raspberry Pi 5; INT8 LSTM autoencoder (1.16 MB) for on-device anomaly detection |
+| [SOCForge](https://github.com/KunakaDK/SOCForge) | Multi-source intrusion detection (Wazuh, Suricata, Sysmon), MITRE ATT&CK rules, hash-chained audit log |
+| [ECU CAN Validation Bench](https://github.com/KunakaDK/ECU-CAN-Communication-Validation-Bench) | C++ CAN-bus validation with fault injection and automated tests |
+| [EV Battery Management System](https://github.com/KunakaDK/EV-Battery-Management-System-BMS-Modelling-Fault-Validation) | MATLAB battery-pack model with BMS monitoring and fault validation |
+| [Cloud Intrusion Detection](https://github.com/KunakaDK/Cloud-Intrusion-Detection-System) | Suricata IDS/IPS deployed on Azure |
+| [Intelligent Parking (VHDL)](https://github.com/KunakaDK/Intelligent_Parking_System_with_VHDL) | FPGA controller design in VHDL |
 
-- Secure digital infrastructures  
-- Intelligent embedded systems  
-- IoT solutions with real-time data processing  
-- Cloud & edge-integrated architectures  
-- AI-powered optimization systems  
+## Tools
 
-I enjoy solving complex problems at the intersection of **electronics, networking, and software security**.
+**Languages:** Python, C/C++, VHDL, MATLAB, SQL<br>
+**ML and edge:** TensorFlow / TFLite (INT8), scikit-learn, ESP32, Raspberry Pi 5, FPGA<br>
+**Security:** Suricata, Wazuh, Sysmon, MITRE ATT&CK<br>
+**Infrastructure:** Docker, Kubernetes/K3s, Azure, AWS, FastAPI, SQLite
 
----
+## Contact
 
-### Concepts
-- Embedded System Architecture & Security  
-- Cryptography & Ethical Hacking  
-- IoT & Cloud Computing  
-- Digital Design & FPGA  
-- Networking & System Administration  
-- AI & Data Engineering  
-
-## Let’s Collaborate
-
-I'm open to:
-
-- Embedded systems projects  
-- Cybersecurity research  
-- AI + IoT applications  
-- Open-source collaboration  
-
-If you build cool things with **code + hardware + security**, we’ll get along well 😄
-
----
-
-⭐ *“Secure systems. Smart devices. Meaningful impact.”*
+[LinkedIn](https://www.linkedin.com/in/kunakadaniel/) · [Portfolio](https://danielkunaka.netlify.app) · kunakadaniel21@gmail.com
