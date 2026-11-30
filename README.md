@@ -1,7 +1,5 @@
 # Daniel Kunaka
 
-Final-year engineering student in **Cybersecurity and Embedded Systems** at ENSA Tétouan, Morocco (ranked 1st of 44, 2025/26).
-
 I work on **dependable, efficient and secure AI for IoT and cyber-physical systems**: anomaly and intrusion detection that runs within the memory, latency and energy limits of edge hardware, with results that can be tested and audited. A second strand of my work applies the same signal-processing and decoding methods to neural data (TReND-CaMinA fellow, 2026).
 
 ## Selected projects
